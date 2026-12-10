@@ -1,0 +1,136 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0755c9">
+  <title>LPC12_Prono</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f2f6fc;
+      color: #17243a;
+    }
+    header {
+      background: #0755c9;
+      color: white;
+      padding: 22px 18px;
+      border-radius: 0 0 22px 22px;
+    }
+    .brand { font-size: 25px; font-weight: bold; }
+    .brand span { color: #b9dcff; }
+    header p { margin-bottom: 0; color: #e0edff; }
+    main { padding: 18px; max-width: 850px; margin: auto; }
+    .welcome {
+      background: white;
+      padding: 20px;
+      border-radius: 16px;
+      margin-bottom: 18px;
+      box-shadow: 0 3px 14px #dce6f4;
+    }
+    h2 { color: #0755c9; margin-top: 0; }
+    .section-title { margin: 25px 0 12px; }
+    .match {
+      background: white;
+      padding: 17px;
+      border-radius: 14px;
+      margin-bottom: 12px;
+      box-shadow: 0 2px 10px #e0e8f3;
+    }
+    .league { color: #718096; font-size: 13px; }
+    .teams {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin: 15px 0;
+      font-weight: bold;
+    }
+    .vs { color: #0755c9; }
+    .status {
+      display: inline-block;
+      background: #e5f0ff;
+      color: #0755c9;
+      padding: 6px 10px;
+      border-radius: 20px;
+      font-size: 12px;
+    }
+    .premium {
+      background: #0755c9;
+      color: white;
+      padding: 22px;
+      border-radius: 16px;
+      margin-top: 22px;
+    }
+    .premium h2 { color: white; }
+    button {
+      border: 0;
+      background: white;
+      color: #0755c9;
+      font-weight: bold;
+      padding: 12px 18px;
+      border-radius: 9px;
+      cursor: pointer;
+    }
+    footer {
+      text-align: center;
+      color: #718096;
+      padding: 25px;
+      font-size: 13px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">LPC12<span>_Prono</span></div>
+    <p>Les analyses football qui éclairent vos choix.</p>
+  </header>
+
+  <main>
+    <section class="welcome">
+      <h2>Bienvenue sur LPC12_Prono</h2>
+      <p>Retrouvez les matchs, les analyses et les pronostics football.</p>
+      <span class="status">⚽ Football uniquement</span>
+    </section>
+
+    <h2 class="section-title">Matchs du jour</h2>
+
+    <div class="match">
+      <div class="league">Championnat de football</div>
+      <div class="teams">
+        <span>Équipe A</span>
+        <span class="vs">VS</span>
+        <span>Équipe B</span>
+      </div>
+      <span class="status">À venir</span>
+    </div>
+
+    <div class="match">
+      <div class="league">Compétition internationale</div>
+      <div class="teams">
+        <span>Équipe C</span>
+        <span class="vs">VS</span>
+        <span>Équipe D</span>
+      </div>
+      <span class="status">À venir</span>
+    </div>
+
+    <section class="premium">
+      <h2>Espace Premium</h2>
+      <p>Accédez aux analyses et pronostics réservés aux membres Premium.</p>
+      <button onclick="alert('Espace Premium bientôt disponible !')">
+        Découvrir Premium
+      </button>
+    </section>
+  </main>
+
+  <footer>
+    LPC12_Prono © 2026 — Les pronostics sont probabilistes.
+    Pariez de manière responsable.
+  </footer>
+</body>
+  </html>
+  
