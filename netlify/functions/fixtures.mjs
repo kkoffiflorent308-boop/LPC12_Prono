@@ -33,9 +33,20 @@ export default async (req) => {
 
     const date = `${parts.find(p => p.type === "year").value}-${parts.find(p => p.type === "month").value}-${parts.find(p => p.type === "day").value}`;
 
-    const url = new URL("https://v3.football.api-sports.io/fixtures");
-    url.searchParams.set("date", date);
-    url.searchParams.set("timezone", "Africa/Abidjan");
+    
+const requestUrl = new URL(req.url);
+const teamId = requestUrl.searchParams.get("team");
+
+const url = new URL("https://v3.football.api-sports.io/fixtures");
+
+if (teamId && /^\d+$/.test(teamId)) {
+  url.searchParams.set("team", teamId);
+  url.searchParams.set("last", "5");
+} else {
+  url.searchParams.set("date", date);
+  url.searchParams.set("timezone", "Africa/Abidjan");
+}
+
 
     const response = await fetch(url, {
       headers: {
