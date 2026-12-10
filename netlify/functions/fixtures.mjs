@@ -55,20 +55,27 @@ export default async (req) => {
       });
     }
 
-    const matches = (data.response || []).map(item => ({
-      id: item.fixture.id,
-      date: item.fixture.date,
-      status: item.fixture.status.short,
-      elapsed: item.fixture.status.elapsed,
-      league: item.league.name,
-      country: item.league.country,
-      home: item.teams.home.name,
-      away: item.teams.away.name,
-      homeLogo: item.teams.home.logo,
-      awayLogo: item.teams.away.logo,
-      homeGoals: item.goals.home,
-      awayGoals: item.goals.away
-    }));
+    
+const matches = (data.response || []).map(item => ({
+  id: item.fixture.id,
+  date: item.fixture.date,
+  status: item.fixture.status.short,
+  elapsed: item.fixture.status.elapsed,
+  league: item.league.name,
+  country: item.league.country,
+
+  homeId: item.teams.home.id,
+  home: item.teams.home.name,
+  homeLogo: item.teams.home.logo,
+
+  awayId: item.teams.away.id,
+  away: item.teams.away.name,
+  awayLogo: item.teams.away.logo,
+
+  homeGoals: item.goals.home,
+  awayGoals: item.goals.away
+}));
+
 
     return new Response(JSON.stringify({
       success: true,
